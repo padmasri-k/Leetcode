@@ -34,6 +34,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/padmasri-k/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/padmasri-k/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/padmasri-k/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/padmasri-k/Leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2540-minimum-common-value](https://github.com/padmasri-k/Leetcode/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/padmasri-k/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/padmasri-k/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -68,6 +69,7 @@
 | [0836-rectangle-overlap](https://github.com/padmasri-k/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0866-prime-palindrome](https://github.com/padmasri-k/Leetcode/tree/master/0866-prime-palindrome) |
 | [1922-count-good-numbers](https://github.com/padmasri-k/Leetcode/tree/master/1922-count-good-numbers) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/padmasri-k/Leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/padmasri-k/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3524-find-x-value-of-array-i](https://github.com/padmasri-k/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/padmasri-k/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -77,6 +79,7 @@
 |  |
 | ------- |
 | [0866-prime-palindrome](https://github.com/padmasri-k/Leetcode/tree/master/0866-prime-palindrome) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/padmasri-k/Leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 ## Primality Test
 |  |
 | ------- |
