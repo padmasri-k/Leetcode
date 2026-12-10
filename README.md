@@ -51,6 +51,7 @@
 | [0001-two-sum](https://github.com/padmasri-k/Leetcode/tree/master/0001-two-sum) |
 | [0037-sudoku-solver](https://github.com/padmasri-k/Leetcode/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/padmasri-k/Leetcode/tree/master/0141-linked-list-cycle) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/padmasri-k/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1331-rank-transform-of-an-array](https://github.com/padmasri-k/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/padmasri-k/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2540-minimum-common-value](https://github.com/padmasri-k/Leetcode/tree/master/2540-minimum-common-value) |
@@ -68,6 +69,7 @@
 | [0342-power-of-four](https://github.com/padmasri-k/Leetcode/tree/master/0342-power-of-four) |
 | [0836-rectangle-overlap](https://github.com/padmasri-k/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0866-prime-palindrome](https://github.com/padmasri-k/Leetcode/tree/master/0866-prime-palindrome) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/padmasri-k/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1922-count-good-numbers](https://github.com/padmasri-k/Leetcode/tree/master/1922-count-good-numbers) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/padmasri-k/Leetcode/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/padmasri-k/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -260,4 +262,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/padmasri-k/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/padmasri-k/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
