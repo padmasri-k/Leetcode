@@ -4,6 +4,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/padmasri-k/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0207-course-schedule](https://github.com/padmasri-k/Leetcode/tree/master/0207-course-schedule) |
 ## Breadth-First Search
 |  |
@@ -190,6 +191,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/padmasri-k/Leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/padmasri-k/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/padmasri-k/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/padmasri-k/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/padmasri-k/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
@@ -266,4 +268,12 @@
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/padmasri-k/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/padmasri-k/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/padmasri-k/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
