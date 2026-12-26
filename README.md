@@ -67,6 +67,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/padmasri-k/Leetcode/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/padmasri-k/Leetcode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/padmasri-k/Leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/padmasri-k/Leetcode/tree/master/0342-power-of-four) |
 | [0836-rectangle-overlap](https://github.com/padmasri-k/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0866-prime-palindrome](https://github.com/padmasri-k/Leetcode/tree/master/0866-prime-palindrome) |
@@ -276,4 +277,8 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/padmasri-k/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/padmasri-k/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
